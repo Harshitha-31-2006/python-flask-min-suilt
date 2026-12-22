@@ -5,6 +5,12 @@ app = Flask(__name__)
 @app.route('/welcome') 
 def welcome(): 
     return "<center><big> Qs_Flaskapp </big></center><hr>" 
+@app.route('/bcode')
+def bcode():
+    return redirect(url_for('/bcode.py')
+@app.route('/bcode')
+def bcode():
+    return redirect(url_for('/bcode.py')
 
 if __name__ == '__main__':
 
