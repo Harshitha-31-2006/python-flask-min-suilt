@@ -8,9 +8,7 @@ def welcome():
 @app.route('/bcode')
 def bcode():
     return redirect(url_for('/bcode.py')
-@app.route('/bcode')
-def bcode():
-    return redirect(url_for('/bcode.py')
+
 
 if __name__ == '__main__':
 
